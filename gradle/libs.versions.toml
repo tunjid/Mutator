@@ -1,7 +1,7 @@
 [versions]
 androidGradlePlugin = "9.5.3"
 axion-release = "1.21.5"
-dokka = "2.3.0"
+dokka = "2.3.1"
 composeMultiplatform = "1.13.0"
 junit4 = "4.13.2"
 kotlin = "2.5.0"
